@@ -122,21 +122,19 @@ export default function App() {
             onMouseLeave={() => setIsVersionOne(true)}
             className="lg:col-span-5 relative group w-full max-w-md mx-auto mt-12 lg:mt-0"
           >
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-purple-600/10 blur-[100px] rounded-full pointer-events-none" />
-            <div className="absolute -bottom-10 -right-10 w-[200px] h-[200px] bg-blue-600/10 blur-[80px] rounded-full pointer-events-none opacity-50 group-hover:opacity-100 transition-opacity" />
-
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[100%] h-[100%] bg-purple-600/10 blur-[100px] rounded-full pointer-events-none" />
+            <div className="absolute -bottom-10 -right-10 w-[150px] h-[150px] bg-blue-600/10 blur-[80px] rounded-full pointer-events-none opacity-50 group-hover:opacity-100 transition-opacity" />
             <div className="relative border border-white/10 p-3 md:p-4 rounded-[2.5rem] 
             bg-gradient-to-br from-slate-900 via-blue-950/40 to-slate-900 
             backdrop-blur-md shadow-2xl overflow-hidden transition-all duration-500 
             hover:border-accent/40 hover:shadow-[0_0_40px_-10px_rgba(168,85,247,0.3)]"
             >
 
-              <div className="absolute inset-0 bg-gradient-to-tr from-purple-900/10 via-transparent to-blue-900/10 pointer-events-none" />
-
-              <div className="relative h-72 md:h-96 w-full overflow-hidden rounded-[1.5rem] border border-white/5 bg-slate-950/50">
+              <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/20 z-10" />
+              <div className="relative w-full h-[430px] md:h-[430px] rounded-[40px] overflow-hidden border border-white/10 group">
                 <img
                   src={isVersionOne ? heroImg1 : heroImg2}
-                  className="w-full h-full object-contain p-4 grayscale group-hover:grayscale-0 transition-all duration-700 scale-100 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                   alt="Arjay Lalas"
                 />
 
@@ -164,7 +162,7 @@ export default function App() {
           <div className="lg:col-span-5 grid grid-cols-2 gap-4 relative">
             <div className="absolute inset-0 bg-accent/5 blur-[100px] -z-10" />
             <div className="col-span-2 h-72 md:h-96 rounded-[40px] overflow-hidden border border-white/10 group bg-panel">
-              <img src={"https://i.pinimg.com/736x/69/60/03/696003e0f60df2812913bd14c19e2e79.jpg"} alt="Development" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
+              <img src={"https://i.pinimg.com/736x/69/60/03/696003e0f60df2812913bd14c19e2e79.jpg"} alt="Development" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             </div>
           </div>
 
@@ -234,7 +232,7 @@ export default function App() {
             viewport={{ once: true }}
             className="md:col-span-2 group relative h-[500px] border border-white/10 rounded-[40px] overflow-hidden bg-panel"
           >
-            <img src={dashboardOffice} alt="Laravel Dashboard" className="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" />
+            <img src={dashboardOffice} alt="Laravel Dashboard" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10" />
 
             <div className="absolute bottom-10 left-8 md:left-12 z-20 space-y-4">
@@ -255,7 +253,7 @@ export default function App() {
             className="group border border-white/10 rounded-[40px] overflow-hidden bg-panel flex flex-col"
           >
             <div className="h-64 overflow-hidden relative">
-              <img src={port1} alt="Portfolio Site" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" />
+              <img src={port1} alt="Portfolio Site" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             </div>
             <div className="p-8 space-y-4">
               <div className="flex gap-2 font-code text-[9px]">
