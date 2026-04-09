@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;800&family=Space+Mono&display=swap');
+@theme {
+  --color-bg: #030303;           
+  --color-panel: #0a0a0c;        
+  --color-accent: #a855f7;       
+  --color-border: rgba(255, 255, 255, 0.06);
+  
+  --font-main: 'Inter', sans-serif;
+  --font-code: 'JetBrains Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section, header, footer {
+  scroll-margin-top: 100px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: #cbd5e1; 
+  font-family: var(--font-main);
+  background-image: 
+    radial-gradient(circle at 50% -20%, rgba(168, 85, 247, 0.08), transparent 40%),
+    radial-gradient(circle at 0% 100%, rgba(30, 64, 175, 0.05), transparent 30%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 10px;
+}
