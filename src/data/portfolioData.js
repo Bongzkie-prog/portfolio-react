@@ -41,7 +41,7 @@ export const socialLinks = [
     {
         name: 'GitHub',
         handle: 'GH',
-        link: 'https://github.com/Bongzkie-prog',
+        link: '',
         hoverColor: 'hover:text-white',
     },
     {
