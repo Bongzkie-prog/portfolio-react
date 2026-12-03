@@ -30,7 +30,6 @@ export default function Contact() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {/* Email Card */}
                 <motion.a
                     href="mailto:lalasarjay24@gmail.com"
                     whileHover={{ y: -8 }}
@@ -72,8 +71,7 @@ export default function Contact() {
                         </div>
                     </div>
                 </motion.a>
-
-                {/* Phone Card */}
+                
                 <motion.a
                     href="tel:+639927633339"
                     whileHover={{ y: -8 }}
@@ -119,7 +117,6 @@ export default function Contact() {
                     </div>
                 </motion.a>
 
-                {/* Location Card */}
                 <motion.div
                     whileHover={{ y: -8 }}
                     className="group p-8 rounded-[35px] border border-white/10 bg-gradient-to-br from-slate-900 to-black hover:border-accent/40 transition-all duration-500 relative overflow-hidden"
