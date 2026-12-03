@@ -37,8 +37,7 @@ export default function Navbar() {
                         className="h-10 w-10 md:h-11 md:w-11 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
                     />
                 </a>
-
-                {/* Desktop Links with Animated Active Pill */}
+                
                 <div className="hidden md:flex gap-1 bg-white/5 rounded-full p-1 border border-white/5">
                     {navLinks.map((link) => {
                         const isActive = activeSection === link.id;
@@ -62,7 +61,6 @@ export default function Navbar() {
                     })}
                 </div>
 
-                {/* CTA & Mobile Hamburger */}
                 <div className="flex items-center gap-2 pr-1">
                     <a
                         href="#contact"
@@ -93,8 +91,7 @@ export default function Navbar() {
                     </button>
                 </div>
             </div>
-
-            {/* Mobile Dropdown */}
+            
             <AnimatePresence>
                 {isOpen && (
                     <motion.div
