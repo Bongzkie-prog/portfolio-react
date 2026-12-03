@@ -5,7 +5,6 @@ export default function About() {
     return (
         <section id="about" className="mt-32 md:mt-52 px-6 max-w-7xl mx-auto font-main">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center text-left">
-                {/* Left Image */}
                 <div className="lg:col-span-5 relative">
                     <div className="absolute inset-0 bg-accent/10 blur-[100px] -z-10" />
                     <div className="h-80 md:h-[420px] rounded-[40px] overflow-hidden border border-white/10 group bg-panel">
@@ -16,8 +15,7 @@ export default function About() {
                         />
                     </div>
                 </div>
-
-                {/* Right Bio & Seamless Marquee */}
+                
                 <div className="lg:col-span-7 space-y-6">
                     <div className="inline-block px-3.5 py-1 border border-white/10 rounded-full bg-white/5">
                         <span className="font-code text-accent text-[10px] uppercase tracking-widest">
@@ -45,8 +43,7 @@ export default function About() {
                             expanding into backend logic and record-keeping web systems one project at a time.
                         </p>
                     </div>
-
-                    {/* Seamless Infinite Skills Marquee */}
+                    
                     <div className="pt-8 overflow-hidden relative">
                         <div className="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-bg to-transparent z-10 pointer-events-none" />
                         <div className="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-bg to-transparent z-10 pointer-events-none" />
