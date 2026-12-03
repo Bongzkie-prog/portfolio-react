@@ -38,7 +38,6 @@ export default function Projects() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {/* Card 1: Featured Wide Card */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -53,7 +52,6 @@ export default function Projects() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent z-10" />
 
-                    {/* Top Right Action Pill */}
                     <div className="absolute top-6 right-6 z-20 h-11 w-11 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white group-hover:bg-accent group-hover:border-accent transition-all">
                         <ArrowUpRight className="w-5 h-5" />
                     </div>
@@ -76,7 +74,6 @@ export default function Projects() {
                     </div>
                 </motion.div>
 
-                {/* Card 2: Portfolio Site */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -118,7 +115,7 @@ export default function Projects() {
                         ))}
                     </div>
                 </motion.div>
-                {/* Card 3: Interactive Digital Greeting Cards */}
+                
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -161,7 +158,6 @@ export default function Projects() {
                 </motion.div>
             </div>
 
-            {/* Case Study Modal */}
             <AnimatePresence>
                 {selectedProject && (
                     <motion.div
