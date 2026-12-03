@@ -11,7 +11,6 @@ export default function Hero() {
     return (
         <header id="home" className="relative pt-32 md:pt-48 px-6 max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                {/* Left Column */}
                 <div className="lg:col-span-7 space-y-8 text-center lg:text-left">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -35,8 +34,7 @@ export default function Hero() {
                             Building clean, responsive interfaces and practical web systems—turning ideas into real, working websites through modern web tools and continuous learning.
                         </p>
                     </motion.div>
-
-                    {/* Social Pills */}
+                    
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -62,8 +60,7 @@ export default function Hero() {
                         ))}
                     </motion.div>
                 </div>
-
-                {/* Right Column: Interactive Dual-State Portrait */}
+                
                 <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -89,7 +86,6 @@ export default function Hero() {
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                                 alt="Arjay Lalas"
                             />
-                            {/* Scanline Overlay */}
                             <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0)_50%,rgba(255,255,255,0.02)_50%),linear-gradient(90deg,rgba(59,130,246,0.05),rgba(0,0,0,0),rgba(168,85,247,0.05))] bg-[size:100%_4px,4px_100%] pointer-events-none" />
                         </div>
 
