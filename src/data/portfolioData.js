@@ -1,11 +1,9 @@
 export const navLinks = [
-    { name: 'Home', id: 'home' },
-    { name: 'About', id: 'about' },
-    { name: 'Services', id: 'services' },
-    // { name: 'Projects', id: 'project' },
-    { name: 'Contact', id: 'contact' },
+    { id: 'home', name: 'Home' },
+    { id: 'services', name: 'Services' },
+    { id: 'about', name: 'About' },
+    { id: 'contact', name: 'Contact' },
 ];
-
 export const servicesData = [
     {
         id: 'web-application',

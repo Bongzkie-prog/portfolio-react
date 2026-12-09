@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowUpRight } from 'lucide-react';
 import { navLinks } from '../data/portfolioData';
-import arjayLogo from '../assets/arjaylogo.jpg';
+import arjayLogo from '../assets/arjaylogo.jpeg';
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
@@ -28,16 +29,19 @@ export default function Navbar() {
     }, []);
 
     return (
-        <nav className="fixed top-4 md:top-6 left-1/2 -translate-x-1/2 z-[100] w-[92%] max-w-4xl font-main">
-            <div className="flex items-center justify-between p-2 bg-black/70 backdrop-blur-2xl border border-white/10 rounded-full shadow-2xl relative">
-                <a href="#home" className="inline-flex items-center group">
+        <nav className="fixed top-0 left-0 right-0 z-[100] w-full bg-[#061A1E]/85 backdrop-blur-2xl border-b border-white/10 shadow-2xl font-main">
+            <div className="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 py-3">
+                <a href="#home" className="inline-flex items-center gap-3 group shrink-0">
                     <img
                         src={arjayLogo}
-                        alt="<Arjay/> Logo"
+                        alt="A.L Creative Studio Logo"
                         className="h-10 w-10 md:h-11 md:w-11 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
                     />
+                    <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors whitespace-nowrap">
+                        A.L Creative Studio
+                    </span>
                 </a>
-                
+
                 <div className="hidden md:flex gap-1 bg-white/5 rounded-full p-1 border border-white/5">
                     {navLinks.map((link) => {
                         const isActive = activeSection === link.id;
@@ -45,7 +49,7 @@ export default function Navbar() {
                             <a
                                 key={link.id}
                                 href={`#${link.id}`}
-                                className={`relative px-5 py-2 text-[12px] font-semibold rounded-full transition-colors ${isActive ? 'text-white' : 'text-white/60 hover:text-white'
+                                className={`relative px-5 py-2 text-[12px] font-semibold rounded-full whitespace-nowrap transition-colors ${isActive ? 'text-white' : 'text-white/60 hover:text-white'
                                     }`}
                             >
                                 {isActive && (
@@ -61,12 +65,13 @@ export default function Navbar() {
                     })}
                 </div>
 
-                <div className="flex items-center gap-2 pr-1">
+                <div className="flex items-center gap-2 shrink-0">
                     <a
                         href="#contact"
-                        className="hidden sm:inline-block px-6 py-2.5 bg-accent text-white font-bold text-[11px] rounded-full hover:scale-105 hover:shadow-[0_0_20px_rgba(22,125,141,0.5)] transition-all"
+                        className="group hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 bg-accent text-white font-bold text-[11px] rounded-full whitespace-nowrap hover:scale-105 hover:shadow-[0_0_20px_rgba(22,125,141,0.5)] transition-all"
                     >
-                        Hire Me
+                        <span>Start a new Project</span>
+                        <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </a>
 
                     <button
@@ -91,28 +96,41 @@ export default function Navbar() {
                     </button>
                 </div>
             </div>
-            
+
             <AnimatePresence>
                 {isOpen && (
                     <motion.div
-                        initial={{ opacity: 0, y: -10, scale: 0.95 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        exit={{ opacity: 0, y: -10, scale: 0.95 }}
-                        className="absolute top-20 left-0 w-full p-2 md:hidden"
+                        initial={{ opacity: 0, y: -10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: -10 }}
+                        className="w-full md:hidden border-t border-white/10 bg-[#061A1E]/95 backdrop-blur-3xl"
                     >
-                        <div className="bg-zinc-950/95 backdrop-blur-3xl border border-white/10 rounded-[30px] p-8 shadow-2xl space-y-6">
+                        <div className="p-8 space-y-6">
                             <div className="flex flex-col gap-4">
                                 {navLinks.map((link) => (
                                     <a
                                         key={link.id}
                                         href={`#${link.id}`}
                                         onClick={() => setIsOpen(false)}
-                                        className={`text-4xl font-extrabold italic tracking-tighter transition-colors ${activeSection === link.id ? 'text-accent' : 'text-white/30 hover:text-accent'
+                                        className={`text-4xl font-extrabold italic tracking-tighter transition-colors ${activeSection === link.id
+                                                ? 'text-accent'
+                                                : 'text-white/30 hover:text-accent'
                                             }`}
                                     >
                                         {link.name}.
                                     </a>
                                 ))}
+                            </div>
+
+                            <div className="pt-4 border-t border-white/10">
+                                <a
+                                    href="#contact"
+                                    onClick={() => setIsOpen(false)}
+                                    className="group w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-white font-bold text-xs uppercase tracking-[0.18em] rounded-full shadow-[0_0_20px_rgba(22,125,141,0.4)]"
+                                >
+                                    <span>Start a new Project</span>
+                                    <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                                </a>
                             </div>
                         </div>
                     </motion.div>

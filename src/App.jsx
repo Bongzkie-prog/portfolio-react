@@ -1,9 +1,9 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import About from './components/About';
 import Services from './components/Services';
-// import Projects from './components/Projects';
+import About from './components/About';
 import Contact from './components/Contact';
+import arjayLogo from './assets/arjaylogo.jpeg';
 
 export default function App() {
   return (
@@ -15,23 +15,27 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
         <Services />
-        {/* <Projects /> */}
+        <About />
         <Contact />
       </main>
 
-      <footer className="mt-16 py-10 px-6 border-t border-white/5 font-main">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-slate-500 text-[10px] uppercase tracking-[0.2em] font-code">
-            © {new Date().getFullYear()} Arjay Lalas. All Rights Reserved.
-          </p>
-          <div className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-green-500 animate-pulse" />
-            <span className="text-slate-500 text-[10px] uppercase tracking-[0.2em] font-code">
-              Available for new projects
+      <footer className="mt-16 py-10 px-6 border-t border-white/10 font-main">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+          <a href="#home" className="inline-flex items-center gap-3 group">
+            <img
+              src={arjayLogo}
+              alt="A.L Creative Studio Logo"
+              className="h-10 w-10 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
+            />
+            <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors">
+              A.L Creative Studio
             </span>
-          </div>
+          </a>
+
+          <p className="text-slate-500 font-bold text-[10px] uppercase tracking-[0.2em] font-code">
+            © {new Date().getFullYear()} A.L Creative Studio
+          </p>
         </div>
       </footer>
     </div>
