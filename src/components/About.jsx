@@ -20,7 +20,7 @@ import {
 import { skills } from '../data/portfolioData';
 import aboutPhoto from '../assets/hero.jpg';
 
-const studioPillars = [
+const corePillars = [
     {
         icon: Code2,
         title: 'Clean Frontend Architecture',
@@ -98,7 +98,7 @@ export default function About() {
                     <div className="relative h-80 md:h-[420px] rounded-[36px] overflow-hidden border border-aqua-soft/20 group bg-panel shadow-2xl">
                         <img
                             src={aboutPhoto}
-                            alt="Arjay Lalas - Founder of A.L Creative Studio"
+                            alt="Arjay Lalas - Web and Mobile Developer"
                             className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#061A1E] via-[#061A1E]/20 to-transparent" />
@@ -106,7 +106,7 @@ export default function About() {
                         <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-[#061A1E]/85 backdrop-blur-md border border-aqua-soft/20 flex items-center justify-between gap-3">
                             <div>
                                 <p className="font-code text-[10px] text-aqua-soft uppercase tracking-[0.2em]">
-                                    Founder &amp; Developer
+                                    Web &amp; Mobile Developer
                                 </p>
                                 <p className="text-sm font-bold text-white">Arjay Lalas</p>
                             </div>
@@ -126,10 +126,10 @@ export default function About() {
                                 Education
                             </p>
                             <h3 className="text-sm md:text-base font-bold text-white leading-snug">
-                                Bachelor Degree, BS Information Technology
+                                Bachelor of Science in Information Technology
                             </h3>
                             <p className="text-xs text-slate-400">
-                                Pangasinan State University
+                                Pangasinan State University (2020 – 2024)
                             </p>
                         </div>
                     </div>
@@ -137,7 +137,7 @@ export default function About() {
                     <div className="grid grid-cols-2 gap-4">
                         <div className="p-5 rounded-3xl bg-gradient-to-br from-[#0B252B] to-[#061A1E] border border-white/10">
                             <p className="font-code text-[10px] text-aqua-soft uppercase tracking-widest mb-1">
-                                Studio Motto
+                                Core Motto
                             </p>
                             <p className="text-sm font-bold text-white">Code | Create | Captivate</p>
                         </div>
@@ -169,7 +169,7 @@ export default function About() {
                             whileTap={{ scale: 0.98 }}
                             className="group w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 bg-accent hover:bg-[#198ca0] text-aqua-soft rounded-full font-code text-xs uppercase tracking-[0.2em] font-bold border border-aqua-soft/25 shadow-[0_0_25px_rgba(22,125,141,0.35)] hover:shadow-[0_0_32px_rgba(185,228,232,0.2)] transition-all duration-300"
                         >
-                            <span>Start a new Project</span>
+                            <span>Start a New Project</span>
                             <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </motion.a>
                     </div>
@@ -178,7 +178,7 @@ export default function About() {
                 <div className="lg:col-span-7 space-y-6">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 border border-aqua-soft/25 rounded-full bg-accent/10">
                         <span className="font-code text-aqua-soft text-[10px] uppercase tracking-[0.22em]">
-                            About_The_Studio
+                            About_Me
                         </span>
                     </div>
 
@@ -188,10 +188,9 @@ export default function About() {
 
                     <div className="space-y-4 text-slate-300/85 text-base md:text-lg font-normal leading-relaxed max-w-2xl">
                         <p>
-                            I&apos;m <span className="text-white font-semibold">Arjay Lalas</span>, the founder and
-                            developer behind{' '}
-                            <span className="text-aqua-soft font-semibold">A.L Creative Studio</span>. I design clean
-                            interfaces and build responsive websites and{' '}
+                            I&apos;m <span className="text-white font-semibold">Arjay Lalas</span>, a freelance{' '}
+                            <span className="text-aqua-soft font-semibold">Web &amp; Mobile Developer</span> based in
+                            Pangasinan. I design clean interfaces and build responsive websites alongside{' '}
                             <span className="text-aqua-soft font-semibold">Flutter mobile applications</span> backed by
                             Firebase to help individuals and businesses establish a strong digital presence.
                         </p>
@@ -199,7 +198,7 @@ export default function About() {
                         <p className="text-slate-400 text-base leading-relaxed">
                             Guided by <span className="text-aqua-soft font-medium">Code | Create | Captivate</span>, I
                             focus on clear structure, modern visual polish, and practical front-end and mobile
-                            application experiences—continually growing my craft one project at a time.
+                            application experiences—continually refining my craft one project at a time.
                         </p>
                     </div>
 
@@ -216,9 +215,9 @@ export default function About() {
                         </motion.a>
                     </div>
 
-                    {/* 3 Studio Pillars */}
+                    {/* 3 Core Pillars */}
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
-                        {studioPillars.map((item) => {
+                        {corePillars.map((item) => {
                             const Icon = item.icon;
                             return (
                                 <div
