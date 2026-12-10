@@ -57,11 +57,7 @@ export default function Navbar() {
                         className="h-10 w-10 md:h-11 md:w-11 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
                     />
                     <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors whitespace-nowrap">
-<<<<<<< HEAD
                         A.L Creative Studio
-=======
-                        A.L Creative Solution
->>>>>>> 8ee6cf7 (work section alter)
                     </span>
                 </a>
 
