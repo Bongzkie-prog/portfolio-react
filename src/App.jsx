@@ -31,12 +31,20 @@ export default function App() {
               className="h-10 w-10 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
             />
             <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors">
+<<<<<<< HEAD
               A.L Creative Studio
+=======
+              A.L Creative Solution 
+>>>>>>> 8ee6cf7 (work section alter)
             </span>
           </a>
 
           <p className="text-slate-500 font-bold text-[10px] uppercase tracking-[0.2em] font-code">
+<<<<<<< HEAD
             © {new Date().getFullYear()} A.L Creative Studio
+=======
+            © {new Date().getFullYear()} A.L Creative Solution
+>>>>>>> 8ee6cf7 (work section alter)
           </p>
         </div>
       </footer>

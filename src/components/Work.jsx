@@ -16,8 +16,8 @@ import {
 import inv1 from '../assets/dashboard_contruction_inventory.png';
 import inv2 from '../assets/stock_management_construction_inventory.png';
 import inv3 from '../assets/stock_management_construction_inventory_2.png';
-import hours1 from '../assets/hours_track_overview.png';
-import hours2 from '../assets/monthly_progress_hours_track.png';
+import hours1 from '../assets/hours_track_1.png';
+import hours2 from '../assets/hours_track_2.png';
 
 const workProjects = [
     {
@@ -197,12 +197,6 @@ export default function Work() {
                                     </span>
                                 </div>
 
-                                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                                    <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/90 group-hover:bg-[#198ca0] text-white font-code text-[10px] uppercase tracking-[0.18em] font-bold shadow-lg transition-all">
-                                        <Maximize2 className="w-3 h-3" />
-                                        Click to View Screenshots
-                                    </span>
-                                </div>
                             </button>
 
                             <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
