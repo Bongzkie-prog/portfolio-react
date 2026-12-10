@@ -36,7 +36,7 @@ export default function App() {
           </a>
 
           <p className="text-slate-500 font-bold text-[10px] uppercase tracking-[0.2em] font-code">
-            © {new Date().getFullYear()} Arjay Lalas
+            © {new Date().getFullYear()} A.L Creative Studio
           </p>
         </div>
       </footer>
