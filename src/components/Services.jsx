@@ -63,12 +63,6 @@ export default function Services() {
                         WHAT I <span className="text-aqua-soft">BUILD</span> &amp; <span className="text-accent">DESIGN.</span>
                     </h2>
                 </div>
-
-                <p className="text-slate-400 text-sm md:text-base max-w-md leading-relaxed">
-                    Focused on <span className="text-aqua-soft font-medium">Web Design</span>,{' '}
-                    <span className="text-aqua-soft font-medium">Front-End Development</span>, and{' '}
-                    <span className="text-aqua-soft font-medium">Flutter Mobile Applications</span> with Firebase—clean interfaces and practical workflows.
-                </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

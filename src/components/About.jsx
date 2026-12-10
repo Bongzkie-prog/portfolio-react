@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import {
     Code2,
     Palette,
-    Smartphone,
+    Server,
     MapPin,
     CheckCircle2,
     GraduationCap,
@@ -23,33 +23,24 @@ import aboutPhoto from '../assets/hero.jpg';
 const corePillars = [
     {
         icon: Code2,
-        title: 'Clean Frontend Architecture',
-        desc: 'Fast, responsive web interfaces built with modern React, Tailwind CSS, and maintainable code.',
+        title: 'Responsive Web Development',
+        desc: 'Fast, mobile-friendly websites built with modern React, Tailwind CSS, and clean frontend architecture.',
     },
     {
         icon: Palette,
         title: 'Intentional UI/UX & Design',
-        desc: 'Visual clarity, cohesive layouts, and clean interfaces tailored to your goals.',
+        desc: 'Visual clarity, cohesive layouts, and user-centered interfaces tailored to your brand goals.',
     },
     {
-        icon: Smartphone,
-        title: 'Flutter Mobile Applications',
-        desc: 'Responsive mobile apps built with Flutter and integrated with Firebase for real-time data.',
+        icon: Server,
+        title: 'Full Stack & Web Automation',
+        desc: 'Expanding into backend workflows, databases, and Google Apps Script integrations for practical web solutions.',
     },
 ];
 
 function getSkillIcon(skillName = '') {
     const normalized = skillName.toLowerCase();
 
-    if (
-        normalized.includes('flutter') ||
-        normalized.includes('mobile') ||
-        normalized.includes('app') ||
-        normalized.includes('android') ||
-        normalized.includes('ios')
-    ) {
-        return Smartphone;
-    }
     if (normalized.includes('react') || normalized.includes('vite') || normalized.includes('next')) {
         return Braces;
     }
@@ -65,7 +56,7 @@ function getSkillIcon(skillName = '') {
     if (normalized.includes('sql') || normalized.includes('database') || normalized.includes('sheet') || normalized.includes('firebase')) {
         return Database;
     }
-    if (normalized.includes('js') || normalized.includes('javascript') || normalized.includes('node') || normalized.includes('api')) {
+    if (normalized.includes('js') || normalized.includes('javascript') || normalized.includes('node') || normalized.includes('api') || normalized.includes('script')) {
         return Terminal;
     }
     if (normalized.includes('web')) {
@@ -76,11 +67,16 @@ function getSkillIcon(skillName = '') {
 }
 
 export default function About() {
-    const requiredStackItems = ['Mobile Application', 'Flutter'];
+    const baseSkills = skills.filter(
+        (item) =>
+            !item.toLowerCase().includes('flutter') &&
+            !item.toLowerCase().includes('mobile application')
+    );
+    const additionalSkills = ['Google Apps Script'];
     const marqueeSkills = [
-        ...skills,
-        ...requiredStackItems.filter(
-            (item) => !skills.some((existing) => existing.toLowerCase() === item.toLowerCase())
+        ...baseSkills,
+        ...additionalSkills.filter(
+            (item) => !baseSkills.some((existing) => existing.toLowerCase() === item.toLowerCase())
         ),
     ];
 
@@ -98,7 +94,7 @@ export default function About() {
                     <div className="relative h-80 md:h-[420px] rounded-[36px] overflow-hidden border border-aqua-soft/20 group bg-panel shadow-2xl">
                         <img
                             src={aboutPhoto}
-                            alt="Arjay Lalas - Web and Mobile Developer"
+                            alt="Arjay Lalas - Founder of A.L Creative Studio"
                             className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#061A1E] via-[#061A1E]/20 to-transparent" />
@@ -106,7 +102,7 @@ export default function About() {
                         <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-[#061A1E]/85 backdrop-blur-md border border-aqua-soft/20 flex items-center justify-between gap-3">
                             <div>
                                 <p className="font-code text-[10px] text-aqua-soft uppercase tracking-[0.2em]">
-                                    Web &amp; Mobile Developer
+                                    Founder | Web Developer
                                 </p>
                                 <p className="text-sm font-bold text-white">Arjay Lalas</p>
                             </div>
@@ -137,7 +133,7 @@ export default function About() {
                     <div className="grid grid-cols-2 gap-4">
                         <div className="p-5 rounded-3xl bg-gradient-to-br from-[#0B252B] to-[#061A1E] border border-white/10">
                             <p className="font-code text-[10px] text-aqua-soft uppercase tracking-widest mb-1">
-                                Core Motto
+                                Studio Motto
                             </p>
                             <p className="text-sm font-bold text-white">Code | Create | Captivate</p>
                         </div>
@@ -159,7 +155,7 @@ export default function About() {
                                 Have a project in mind?
                             </p>
                             <p className="text-xs text-slate-400 leading-relaxed">
-                                Let&apos;s build a clean, practical web or Flutter mobile application tailored to your goals.
+                                Let&apos;s build a clean, responsive website or practical web solution tailored to your goals.
                             </p>
                         </div>
 
@@ -188,17 +184,18 @@ export default function About() {
 
                     <div className="space-y-4 text-slate-300/85 text-base md:text-lg font-normal leading-relaxed max-w-2xl">
                         <p>
-                            I&apos;m <span className="text-white font-semibold">Arjay Lalas</span>, a freelance{' '}
-                            <span className="text-aqua-soft font-semibold">Web &amp; Mobile Developer</span> based in
-                            Pangasinan. I design clean interfaces and build responsive websites alongside{' '}
-                            <span className="text-aqua-soft font-semibold">Flutter mobile applications</span> backed by
-                            Firebase to help individuals and businesses establish a strong digital presence.
+                            I&apos;m <span className="text-white font-semibold">Arjay Lalas</span>, the founder of{' '}
+                            <span className="text-aqua-soft font-semibold">A.L Creative Studio</span>, where I design
+                            and build clean, <span className="text-aqua-soft font-semibold">responsive websites</span>{' '}
+                            that help individuals and businesses establish a strong digital presence.
                         </p>
 
                         <p className="text-slate-400 text-base leading-relaxed">
                             Guided by <span className="text-aqua-soft font-medium">Code | Create | Captivate</span>, I
-                            focus on clear structure, modern visual polish, and practical front-end and mobile
-                            application experiences—continually refining my craft one project at a time.
+                            am also an{' '}
+                            <span className="text-aqua-soft font-semibold">aspiring Full Stack Developer</span>—continuously
+                            enhancing my skills across modern frontend frameworks, backend systems, and web automation
+                            to deliver complete, end-to-end digital solutions.
                         </p>
                     </div>
 
@@ -215,7 +212,6 @@ export default function About() {
                         </motion.a>
                     </div>
 
-                    {/* 3 Core Pillars */}
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                         {corePillars.map((item) => {
                             const Icon = item.icon;

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import { navLinks } from '../data/portfolioData';
@@ -8,8 +8,27 @@ export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [activeSection, setActiveSection] = useState('home');
 
+    const orderedNavLinks = useMemo(() => {
+        const withoutWork = navLinks.filter((link) => link.id !== 'work');
+        const workLink = navLinks.find((link) => link.id === 'work') || {
+            id: 'work',
+            name: 'Work',
+        };
+        const aboutIndex = withoutWork.findIndex((link) => link.id === 'about');
+
+        if (aboutIndex === -1) {
+            return [...withoutWork, workLink];
+        }
+
+        return [
+            ...withoutWork.slice(0, aboutIndex),
+            workLink,
+            ...withoutWork.slice(aboutIndex),
+        ];
+    }, []);
+
     useEffect(() => {
-        const sections = navLinks
+        const sections = orderedNavLinks
             .map((link) => document.getElementById(link.id))
             .filter(Boolean);
 
@@ -26,7 +45,7 @@ export default function Navbar() {
 
         sections.forEach((sec) => observer.observe(sec));
         return () => observer.disconnect();
-    }, []);
+    }, [orderedNavLinks]);
 
     return (
         <nav className="fixed top-0 left-0 right-0 z-[100] w-full bg-[#061A1E]/85 backdrop-blur-2xl border-b border-white/10 shadow-2xl font-main">
@@ -34,16 +53,16 @@ export default function Navbar() {
                 <a href="#home" className="inline-flex items-center gap-3 group shrink-0">
                     <img
                         src={arjayLogo}
-                        alt="A.L Creative Studio Logo"
+                        alt="Arjay Lalas Logo"
                         className="h-10 w-10 md:h-11 md:w-11 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
                     />
                     <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors whitespace-nowrap">
-                        A.L Creative Studio
+                        Arjay Lalas
                     </span>
                 </a>
 
                 <div className="hidden md:flex gap-1 bg-white/5 rounded-full p-1 border border-white/5">
-                    {navLinks.map((link) => {
+                    {orderedNavLinks.map((link) => {
                         const isActive = activeSection === link.id;
                         return (
                             <a
@@ -70,7 +89,7 @@ export default function Navbar() {
                         href="#contact"
                         className="group hidden sm:inline-flex items-center gap-1.5 px-5 py-2.5 bg-accent text-white font-bold text-[11px] rounded-full whitespace-nowrap hover:scale-105 hover:shadow-[0_0_20px_rgba(22,125,141,0.5)] transition-all"
                     >
-                        <span>Start a new Project</span>
+                        <span>Start a New Project</span>
                         <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </a>
 
@@ -107,14 +126,14 @@ export default function Navbar() {
                     >
                         <div className="p-8 space-y-6">
                             <div className="flex flex-col gap-4">
-                                {navLinks.map((link) => (
+                                {orderedNavLinks.map((link) => (
                                     <a
                                         key={link.id}
                                         href={`#${link.id}`}
                                         onClick={() => setIsOpen(false)}
                                         className={`text-4xl font-extrabold italic tracking-tighter transition-colors ${activeSection === link.id
-                                                ? 'text-accent'
-                                                : 'text-white/30 hover:text-accent'
+                                            ? 'text-accent'
+                                            : 'text-white/30 hover:text-accent'
                                             }`}
                                     >
                                         {link.name}.
@@ -128,7 +147,7 @@ export default function Navbar() {
                                     onClick={() => setIsOpen(false)}
                                     className="group w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-white font-bold text-xs uppercase tracking-[0.18em] rounded-full shadow-[0_0_20px_rgba(22,125,141,0.4)]"
                                 >
-                                    <span>Start a new Project</span>
+                                    <span>Start a New Project</span>
                                     <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                                 </a>
                             </div>

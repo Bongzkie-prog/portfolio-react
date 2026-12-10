@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
+import Work from './components/Work';
 import About from './components/About';
 import Contact from './components/Contact';
 import arjayLogo from './assets/arjaylogo.jpeg';
@@ -16,6 +17,7 @@ export default function App() {
       <main>
         <Hero />
         <Services />
+        <Work />
         <About />
         <Contact />
       </main>
@@ -25,16 +27,16 @@ export default function App() {
           <a href="#home" className="inline-flex items-center gap-3 group">
             <img
               src={arjayLogo}
-              alt="A.L Creative Studio Logo"
+              alt="Arjay Lalas Logo"
               className="h-10 w-10 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
             />
             <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors">
-              A.L Creative Studio
+              Arjay Lalas
             </span>
           </a>
 
           <p className="text-slate-500 font-bold text-[10px] uppercase tracking-[0.2em] font-code">
-            © {new Date().getFullYear()} A.L Creative Studio
+            © {new Date().getFullYear()} Arjay Lalas
           </p>
         </div>
       </footer>
