@@ -31,7 +31,7 @@ export default function App() {
               className="h-10 w-10 rounded-xl object-cover border border-white/10 group-hover:border-accent/50 transition-all duration-300"
             />
             <span className="text-sm md:text-base font-extrabold tracking-tight text-white group-hover:text-accent transition-colors">
-              Arjay Lalas
+              A.L Creative Studio
             </span>
           </a>
 
